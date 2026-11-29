@@ -33,7 +33,7 @@ const Footer = () => {
 const App = () => {
   return (
     <>
-      <h1>Mohit Swami</h1>
+      <h1>Hello </h1>
 
       <Front />
       <Hero />
